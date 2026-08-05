@@ -3,7 +3,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/personacarvedin/personacarvedin/main/light.png">
   <img alt="Profile Banner" src="https://raw.githubusercontent.com/personacarvedin/personacarvedin/main/light.png">
 </picture>
-<h1 align="center"> Hello! I'm Dhanyashree N</h1>
 <p align="center">💻 Software Development | Data Science | ML | Quantum Computing </p>
 
 ---
