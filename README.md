@@ -86,11 +86,6 @@ Through my academic projects and research, I have worked on building modular cod
 * Implemented statistical monitoring techniques including Kolmogorov–Smirnov (KS), Population Stability Index (PSI), Chi-Square, and Maximum Mean Discrepancy (MMD) for detecting distribution changes.
 * Built a configurable monitoring framework with SQLite telemetry storage and multi-channel alerting (Slack, Email, Webhooks) to support historical analysis and proactive ML model monitoring.
 
-#### 🌟 [Predicting Employee Attrition Using Behavioural Data](https://github.com/personacarvedin/Employee_Attrition_Prediction)
-* Developed an end-to-end employee attrition prediction system using Python, scikit-learn, XGBoost, and Flask, training and comparing 8 machine learning models on a synthetic behavioural dataset.
-* Built a complete ML pipeline covering synthetic data generation, preprocessing, feature engineering, model evaluation (Precision, Recall, F1-score, ROC-AUC), and explainability using SHAP and Permutation Importance.
-* Created an interactive Flask application supporting single employee and bulk CSV predictions, explainable insights, and published the synthetic dataset on Kaggle for reproducible ML experimentation.
-
 #### 🌦️ [Climate Change Analysis (PySpark and Architecture Evolution)](https://github.com/personacarvedin/ClimateChangeAnalysis)
 * Developed a Spark-based analytics workflow using PySpark, Spark SQL, and Pandas to ingest, clean, and analyze global climate datasets from NASA GISTEMP and Our World in Data.
 * Implemented Spark-based transformations with schema handling, fault-tolerant type casting (try_cast), and distributed joins to improve data reliability when working with inconsistent real-world datasets.
@@ -102,7 +97,11 @@ Through my academic projects and research, I have worked on building modular cod
 
 <details>
 <summary><b>📐 Additional ML Pipelines and Analytics</b></summary>
-
+#### 🌟 [Predicting Employee Attrition Using Behavioural Data](https://github.com/personacarvedin/Employee_Attrition_Prediction)
+* Developed an end-to-end employee attrition prediction system using Python, scikit-learn, XGBoost, and Flask, training and comparing 8 machine learning models on a synthetic behavioural dataset.
+* Built a complete ML pipeline covering synthetic data generation, preprocessing, feature engineering, model evaluation (Precision, Recall, F1-score, ROC-AUC), and explainability using SHAP and Permutation Importance.
+* Created an interactive Flask application supporting single employee and bulk CSV predictions, explainable insights, and published the synthetic dataset on Kaggle for reproducible ML experimentation.
+  
 #### 🔧 [Predictive Maintenance Pipeline](https://github.com/personacarvedin/predictive-maintenance-pipeline)
 * Developed an end-to-end machine learning pipeline for industrial sensor data analysis, including modular preprocessing, feature engineering, model training, and artifact generation.
 * Implemented data quality improvements such as target leakage prevention, class imbalance handling, and stratified validation to improve reliability of failure prediction models.
