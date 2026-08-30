@@ -97,6 +97,7 @@ Through my academic projects and research, I have worked on building modular cod
 
 <details>
 <summary><b>📐 Additional ML Pipelines and Analytics</b></summary>
+  
 #### 🌟 [Predicting Employee Attrition Using Behavioural Data](https://github.com/personacarvedin/Employee_Attrition_Prediction)
 * Developed an end-to-end employee attrition prediction system using Python, scikit-learn, XGBoost, and Flask, training and comparing 8 machine learning models on a synthetic behavioural dataset.
 * Built a complete ML pipeline covering synthetic data generation, preprocessing, feature engineering, model evaluation (Precision, Recall, F1-score, ROC-AUC), and explainability using SHAP and Permutation Importance.
