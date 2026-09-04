@@ -81,15 +81,14 @@ Through my academic projects and research, I have worked on building modular cod
 
 ### 🤖 Machine Learning and Data Science
 
-#### 📊 [ML Monitoring and Drift Detection](https://github.com/personacarvedin/ML-monitoring-system-and-drift-detection)
-* Developed a modular MLOps monitoring service using Python, Flask-RESTful, and SQLAlchemy to track machine learning model performance, data quality, and feature drift through REST APIs.
-* Implemented statistical monitoring techniques including Kolmogorov–Smirnov (KS), Population Stability Index (PSI), Chi-Square, and Maximum Mean Discrepancy (MMD) for detecting distribution changes.
-* Built a configurable monitoring framework with SQLite telemetry storage and multi-channel alerting (Slack, Email, Webhooks) to support historical analysis and proactive ML model monitoring.
-
 #### 🌦️ [Climate Change Analysis (PySpark and Architecture Evolution)](https://github.com/personacarvedin/ClimateChangeAnalysis)
 * Developed a Spark-based analytics workflow using PySpark, Spark SQL, and Pandas to ingest, clean, and analyze global climate datasets from NASA GISTEMP and Our World in Data.
 * Implemented Spark-based transformations with schema handling, fault-tolerant type casting (try_cast), and distributed joins to improve data reliability when working with inconsistent real-world datasets.
 * Analyzed 145 years of climate data and created interactive visualizations using Matplotlib and Plotly, identifying a strong positive correlation (Pearson r = 0.93) between CO₂ emissions and temperature anomalies.
+
+#### 📊 [Happiness Data Analysis](https://github.com/personacarvedin/World-Happiness-Report)
+* Analyzed global socioeconomic datasets across 150+ countries to identify relationships between economic, social, and demographic indicators and happiness scores.
+* Applied exploratory data analysis techniques including correlation analysis, heatmaps, and statistical visualizations to uncover patterns in global wellbeing metrics.
 
 ---
 
@@ -107,12 +106,7 @@ Through my academic projects and research, I have worked on building modular cod
 * Developed an end-to-end machine learning pipeline for industrial sensor data analysis, including modular preprocessing, feature engineering, model training, and artifact generation.
 * Implemented data quality improvements such as target leakage prevention, class imbalance handling, and stratified validation to improve reliability of failure prediction models.
 * Engineered domain-based features and evaluated multiple ML approaches, exporting trained models, performance metrics, and feature importance insights for analysis.
-
-#### 📊 [Happiness Data Analysis](https://github.com/personacarvedin/World-Happiness-Report)
-* Analyzed global socioeconomic datasets across 150+ countries to identify relationships between economic, social, and demographic indicators and happiness scores.
-* Applied exploratory data analysis techniques including correlation analysis, heatmaps, and statistical visualizations to uncover patterns in global wellbeing metrics.
 </details>
-
 <details>
 <summary><b>⚛️ Quantum Computing Projects</b></summary>
 
